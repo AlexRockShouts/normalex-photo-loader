@@ -121,3 +121,7 @@ docker build -t photo-loader .
 docker run --rm -p 3000:3000 -e UPLOAD_TOKEN=geheim photo-loader
 ```
 
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc). See [LICENSE](LICENSE) for the full terms.
+
